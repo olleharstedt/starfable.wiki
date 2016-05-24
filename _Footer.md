@@ -1,0 +1,1 @@
+All rights reserved. Copyright 2016, Olle Härstedt.
