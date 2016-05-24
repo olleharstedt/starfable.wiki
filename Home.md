@@ -4,4 +4,6 @@
 
 Star Fable is a role-playing game set in a far away future, but taking place in our own solar system. The human race has disappeared - instead the planets have been taken over by four new species: The hard-working Rabbits, the noble Lions, the religious and thoughtful Birds and the trading but yet slightly deceitful Rats.
 
-In this game you will together with your friends fight agains the corrupted sides of each race, against secterism and fatal inventions (Birds), against anarchy and violent revolutions (Rabbits), against a decadent aristocracy and a Soviet-like state (Lions), and against heartless and brutal trade organizations (Rats). 
+In this game you will together with your friends fight against the corrupted sides of each race, against secterism and fatal inventions (Birds), against anarchy and violent revolutions (Rabbits), against a decadent aristocracy and a Soviet-like state (Lions), and against heartless and brutal trade organizations (Rats).
+
+On top of this, bigger events are taking place: There are rumours about a fifth coalition getting closer from outer space; the Lions recently destroyed Mercury, a planet that is holy for the Birds, and this have started a diplomatic crisis between the two.
