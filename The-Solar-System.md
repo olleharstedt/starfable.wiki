@@ -1,0 +1,1 @@
+The solar system in this day and age is not what it was. Millions of years has passed since man lived on earth.
