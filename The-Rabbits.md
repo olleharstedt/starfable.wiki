@@ -1,1 +1,1 @@
-Technical, pratical, joyfull. The worker-class of the solar system. Omnipresent but with its capital in the outer parts of the system.
+Technical, pratical, joyfull. The rabbits are the worker-class of the solar system, omnipresent but with its capital in the outer parts of the system.
