@@ -1,4 +1,4 @@
-
+**The four races**
 
 &nbsp; [The Birds](https://github.com/olleharstedt/starfable/wiki/The-Birds)
 
@@ -7,3 +7,11 @@
 &nbsp; [The Rabbits](https://github.com/olleharstedt/starfable/wiki/The-Rabbits)
 
 &nbsp; [The Rats](https://github.com/olleharstedt/starfable/wiki/The-Rats)
+
+** Space **
+
+&nbsp; [To travel in space](https://github.com/olleharstedt/starfable/wiki/To-travel-in-space)
+
+&nbsp; [Gravity](https://github.com/olleharstedt/starfable/wiki/Gravity)
+
+&nbsp; [The solar system](https://github.com/olleharstedt/starfable/wiki/The-Solar-System)
