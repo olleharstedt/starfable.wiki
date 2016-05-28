@@ -1,1 +1,10 @@
 The solar system in this day and age is not what it was. Millions of years has passed since man lived on earth.
+
+A short list of the biggest changes:
+
+* Mercury recently fell apart
+* The moon is a space station
+* Billion people big space stations are built around Venus and Jupiter
+* Mars is mostly used as a mine
+* The asteroid belt outside Mars is highly populated and consists of many independent and semi-independent states
+* Outside Jupiter, not much is happening, except the Rabbits home and mining on and around Saturn
