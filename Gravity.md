@@ -1,0 +1,3 @@
+Gravity is a bitch, but the absence of gravity is even worse. In Star Fable, there is no such thing as artificial gravity - that would be against the laws of physics. Instead, the easiest way to achieve a gravity-like effect is through [rotation](https://en.wikipedia.org/wiki/Artificial_gravity#Rotation). Almost all long distance spaceships are equiped with such devices.
+
+The lack of gravity has a severe effect on animals immune system and skeleton. These days, people of the solar system uses drugs - lots of them - to mitigate this. Drug use and misuse is a common problem, as is side-effects.
