@@ -8,7 +8,7 @@
 
 &nbsp; [The Rats](https://github.com/olleharstedt/starfable/wiki/The-Rats)
 
-** Space **
+**Space**
 
 &nbsp; [To travel in space](https://github.com/olleharstedt/starfable/wiki/To-travel-in-space)
 
