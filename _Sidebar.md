@@ -12,8 +12,8 @@
 
 **Space**
 
+&nbsp; [The solar system](https://github.com/olleharstedt/starfable/wiki/The-Solar-System)
+
 &nbsp; [To travel in space](https://github.com/olleharstedt/starfable/wiki/To-travel-in-space)
 
 &nbsp; [Gravity](https://github.com/olleharstedt/starfable/wiki/Gravity)
-
-&nbsp; [The solar system](https://github.com/olleharstedt/starfable/wiki/The-Solar-System)
