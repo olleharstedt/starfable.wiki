@@ -1,1 +1,3 @@
 This is the future. But it's not a future where anyone can travel anywhere, with the push of a button. You don't take a small boat over the Atlantic ocean, and you don't take a giant cargo ship for a trip around your island. Likewise, to travel between the planets you usually go with the bigger interplanetary cooperation ships, and price and time depends on the planets positions.
+
+TODO: Table with prices
