@@ -10,5 +10,5 @@ There is no such thing as interstellar travel. The solar system is the world, an
 | Moon | Mars | 10 | 2 days | Interplanetary ship |
 
 1. Price is calculated in unit salary for one day's work.
-2. It's always possible to travel cheaper, using the gravity as a sling shot. This is mostly used for automated convoys with raw materials.
+2. It's always possible to travel cheaper and slower, using the gravity as a sling shot. This is mostly used for automated convoys with raw materials.
 3. Travel time varies _heavily_ on planet positions. Displayed here is travel time for closest distance.
