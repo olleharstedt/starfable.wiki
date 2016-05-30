@@ -4,10 +4,11 @@ There is no such thing as interstellar travel. The solar system is the world, an
 
 ### Travel cost and time
 
-| From | To | Price<sup>1</sup> | Optimal travel time<sup>2</sup> | Comment |
+| From | To | Price<sup>1, 2</sup> | Optimal travel time<sup>2</sup> | Comment |
 |------|----|------:|---------------------|---------|
 | Moon | Earth | 1 | 7 h | Atmosphere-going rocket |
 | Moon | Mars | 10 | 2 days | Interplanetary ship |
 
 1. Price is calculated in unit salary for one day's work.
-2. Travel time varies _heavily_ on planet positions. Displayed here is travel time for closest distance.
+2. It's always possible to travel cheaper, using the gravity as a sling shot. This is mostly used for automated convoys with raw materials.
+3. Travel time varies _heavily_ on planet positions. Displayed here is travel time for closest distance.
