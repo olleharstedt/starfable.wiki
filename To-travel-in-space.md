@@ -5,4 +5,4 @@ There is no such thing as interstellar travel. The solar system is the world, an
 | From | To | Price | Optimal travel time | Comment |
 |------|----|------:|---------------------|---------|
 | Moon | Earth | 1 | 7 h | Atmosphere-going rocket |
-| Moon | Mars | 10 | 2 days | Intersplanetary ship |
+| Moon | Mars | 10 | 2 days | Interplanetary ship |
