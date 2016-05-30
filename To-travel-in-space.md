@@ -2,6 +2,8 @@ This is the future. But it's not a future where anyone can travel anywhere, with
 
 There is no such thing as interstellar travel. The solar system is the world, and mostly the inner solar system.
 
+### Travel cost and time
+
 | From | To | Price<sup>1</sup> | Optimal travel time<sup>2</sup> | Comment |
 |------|----|------:|---------------------|---------|
 | Moon | Earth | 1 | 7 h | Atmosphere-going rocket |
