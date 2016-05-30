@@ -8,4 +8,4 @@ There is no such thing as interstellar travel. The solar system is the world, an
 | Moon | Mars | 10 | 2 days | Interplanetary ship |
 
 1. Price is calculated in unit salary for one day's work.
-2. Travel time varies _heavily_ on planet positions.
+2. Travel time varies _heavily_ on planet positions. Displayed here is travel time for closest distance.
