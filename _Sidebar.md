@@ -17,3 +17,5 @@
 &nbsp; [To travel in space](https://github.com/olleharstedt/starfable/wiki/To-travel-in-space)
 
 &nbsp; [Gravity](https://github.com/olleharstedt/starfable/wiki/Gravity)
+
+&nbsp; [The asteroid belt](https://github.com/olleharstedt/starfable/wiki/The-Asteroid-Belt)
