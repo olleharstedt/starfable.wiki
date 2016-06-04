@@ -18,4 +18,6 @@
 
 &nbsp; [Gravity](https://github.com/olleharstedt/starfable/wiki/Gravity)
 
+**Populated places**
+
 &nbsp; [The asteroid belt](https://github.com/olleharstedt/starfable/wiki/The-Asteroid-Belt)
