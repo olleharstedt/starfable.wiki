@@ -1,1 +1,1 @@
-TODO
+The asteroid belt is located between Mars and Jupiter, and populated by all four races. There's is lots of different kinds of state building going on here, and the region is inherently unstable and has been unstable for as long as anyone can remember. The atmosphere is like Latin-America during 1970, but stuck in time.
