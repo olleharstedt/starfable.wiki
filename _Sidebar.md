@@ -20,4 +20,6 @@
 
 **Populated places**
 
+&nbsp; [Earth](https://github.com/olleharstedt/starfable/wiki/Earth)
+
 &nbsp; [The asteroid belt](https://github.com/olleharstedt/starfable/wiki/The-Asteroid-Belt)
