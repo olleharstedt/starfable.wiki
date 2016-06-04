@@ -1,4 +1,4 @@
-Technical, pratical, joyfull. The rabbits are the worker-class of the solar system, omnipresent but with its capital in the outer parts of the system.
+Technical, pratical, joyfull. The rabbits are the worker-class of the solar system, omnipresent but with most of its population in the asteroid belt between Mars and Jupiter. This is the location of the heavist industry in the solar system as well.
 
 ![John](https://github.com/olleharstedt/starfable/blob/master/assets/john_small.jpg)
 
